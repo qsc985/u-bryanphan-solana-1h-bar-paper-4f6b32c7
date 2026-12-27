@@ -19,7 +19,7 @@ const REBALANCE_EVERY = 8; // bars between scheduled rebalances
 const HOLD_N = 4; // names held at target
 const WEIGHT_CAP = 0.235; // per-name cap, safely under the 25% harness cap
 const BAND = 0.045; // hysteresis: ignore weight gaps under 4.5% of equity
-const MAX_SLIPPAGE_BPS = 1000;
+const MAX_SLIPPAGE_BPS = 1000; // wide enough for memecoin pool impact, bounded vs stale closes
 const RISE_LIMIT = 0.25; // exposure may rise at most this much per rebalance
 
 const closes = new Map<string, number[]>();

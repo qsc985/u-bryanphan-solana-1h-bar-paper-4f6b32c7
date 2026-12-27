@@ -37,7 +37,9 @@ On the kit's dev window (a falling tape: buy-and-hold −869 USDC) this bot scor
 with 77 trades and 5.6% max drawdown, reproduced byte for byte across the two executions.
 
 No clock, no randomness, no network: identical bars produce identical orders, so the two
-grading executions match byte for byte.
+grading executions match byte for byte. Parameter variants tried on the dev window
+(12-bar rebalance, wider hysteresis, lower exposure tiers) all scored worse and were
+reverted; the shipped constants are the best of those tested.
 
 ## Layout
 
